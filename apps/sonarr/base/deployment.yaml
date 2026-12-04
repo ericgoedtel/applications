@@ -29,6 +29,9 @@ spec:
             httpGet:
               path: /ping
               port: webui
+              httpHeaders:
+                - name: Host
+                  value: amolicob.cloud
             periodSeconds: 30
             failureThreshold: 10
           volumeMounts:
